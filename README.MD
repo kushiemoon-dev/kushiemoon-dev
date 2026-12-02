@@ -253,7 +253,7 @@
 </tr>
 </table></div>
 
-<sub>Public: <a href="https://github.com/kushiemoon-dev/FLACidal-Mobile">FLACidal Mobile</a> (iOS/Android port) &nbsp;·&nbsp; <a href="https://github.com/kushiemoon-dev/flacidal-extensions">flacidal-extensions</a> (extension registry) &nbsp;·&nbsp; <a href="https://github.com/kushiemoon-dev/shiokaze-bot">shiokaze-bot</a> (Matrix bot for a WoW realm) &nbsp;·&nbsp; Also cooking (private/WIP): YouFLAC Mobile &nbsp;·&nbsp; Client project (private repo): AFDS Mondeville</sub>
+<sub>Public: <a href="https://github.com/kushiemoon-dev/FLACidal-Mobile">FLACidal Mobile</a> (iOS/Android port) &nbsp;·&nbsp; <a href="https://github.com/kushiemoon-dev/flacidal-extensions">flacidal-extensions</a> (extension registry) &nbsp;·&nbsp; Also cooking (private/WIP): YouFLAC Mobile &nbsp;·&nbsp; Client project (private repo): AFDS Mondeville</sub>
 
 <br/>
 

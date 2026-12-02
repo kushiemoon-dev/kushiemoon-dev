@@ -134,7 +134,7 @@
 </td>
 <td align="center" width="33%">
 <img src="https://img.shields.io/badge/♫_YOUFLAC-a855f7?style=for-the-badge&logoColor=white" alt="YouFlac"/>
-<br/><sub>YouTube 4K video<br/>Tidal · Qobuz · Amazon → MKV</sub>
+<br/><sub>YouTube 4K video<br/>Soulseek · Tidal · Qobuz · Amazon → MKV</sub>
 <br/><br/>
 <img src="https://img.shields.io/badge/Go-0d1117?style=flat-square&logo=go&logoColor=a855f7"/>
 <img src="https://img.shields.io/badge/Wails-0d1117?style=flat-square&logo=webassembly&logoColor=a855f7"/>
@@ -199,7 +199,7 @@
 <tr>
 <td align="center" width="33%">
 <img src="https://img.shields.io/badge/PURIFY--TUYA-7c3aed?style=for-the-badge&logoColor=white" alt="purify-tuya"/>
-<br/><sub>Local-first PWA<br/>for Tuya dehumidifiers</sub>
+<br/><sub>Multi-device local control<br/>for Tuya appliances</sub>
 <br/><br/>
 <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=a855f7"/>
 <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=a855f7"/>
@@ -253,7 +253,7 @@
 </tr>
 </table></div>
 
-<sub>Public: <a href="https://github.com/kushiemoon-dev/FLACidal-Mobile">FLACidal Mobile</a> (iOS/Android port) &nbsp;·&nbsp; <a href="https://github.com/kushiemoon-dev/shiokaze-bot">shiokaze-bot</a> (Matrix bot for a WoW realm) &nbsp;·&nbsp; Also cooking (private/WIP): YouFLAC Mobile &nbsp;·&nbsp; Client project (private repo): AFDS Mondeville</sub>
+<sub>Public: <a href="https://github.com/kushiemoon-dev/FLACidal-Mobile">FLACidal Mobile</a> (iOS/Android port) &nbsp;·&nbsp; <a href="https://github.com/kushiemoon-dev/flacidal-extensions">flacidal-extensions</a> (extension registry) &nbsp;·&nbsp; <a href="https://github.com/kushiemoon-dev/shiokaze-bot">shiokaze-bot</a> (Matrix bot for a WoW realm) &nbsp;·&nbsp; Also cooking (private/WIP): YouFLAC Mobile &nbsp;·&nbsp; Client project (private repo): AFDS Mondeville</sub>
 
 <br/>
 
@@ -463,6 +463,6 @@
 ╚════════════════════════════════════════════════════╝
 ```
 
-<sub>Last updated: November 2026 · Made with insomnia and mass amounts of tea</sub>
+<sub>Last updated: December 2026 · Made with insomnia and mass amounts of tea</sub>
 
 </div>
